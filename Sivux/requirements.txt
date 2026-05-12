@@ -1,0 +1,13 @@
+# Sivux GUI dependencies
+# Install with: py -m pip install -r requirements.txt
+#
+# SivuxEngine must be installed separately from the SivuxEngine/ package:
+#   py -m pip install -e ../SivuxEngine
+
+customtkinter>=5.2.2
+Pillow>=12.2.0
+pyautogui>=0.9.54
+pygetwindow>=0.0.9
+numpy>=2.4.4
+opencv-python>=4.13.0.92
+platformdirs>=4.9.6

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "SivuxEngine"
+version = "0.0.1"
+authors = [
+  { name="Signe Rusbjerg" },
+]
+description = "A small package inspired by lackey and sikulix"
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.12"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+]
+dependencies = [
+  "pillow>=10.0.0",
+  "numpy>=1.26.0",
+  "pyautogui>=0.9.54",
+  "opencv-python>=4.8.0",
+  "keyboard>=0.13.5",
+  "mouse>=0.7.1",
+  "pynput>=1.7.6",
+  "pywin32>=306",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov"]
+gui = [
+  "customtkinter>=5.2.2",
+  "pygetwindow>=0.0.9",
+  "platformdirs>=4.9.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
